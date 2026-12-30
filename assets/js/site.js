@@ -21,7 +21,7 @@
     var chips=function(a){return '<div class="chips">'+a.map(function(x){return '<span class="chip">'+esc(x)+'</span>'}).join('')+'</div>'};
     var open=function(id,push){var s=window.STONES[id]; if(!s) return;
       var apps=s.appk.map(function(k,i){return '<span class="chip"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">'+window.ICONS[k]+'</svg>'+esc(s.app[i])+'</span>'}).join('');
-      inner.innerHTML='<div class="sd-media"><img class="main" src="'+s.img_s+'" srcset="'+s.img_s+' 900w, '+s.img+' 1600w" sizes="(max-width:900px) 94vw, 650px" alt="'+esc(s.name)+' granite slab, polished"><img class="cu" src="'+s.cu+'" alt="'+esc(s.name)+' close-up" loading="lazy">'+(s.own?'<span class="badge lbl">Our slab · polished</span>':'<span class="badge lbl">Polished</span>')+'</div>'+
+      inner.innerHTML='<div class="sd-media"><img class="main" src="'+s.img_s+'" srcset="'+s.img_s+' 900w, '+s.img+' 1600w" sizes="(max-width:900px) 94vw, 650px" alt="'+esc(s.name)+' granite slab, polished"><img class="cu" src="'+s.cu+'" alt="'+esc(s.name)+' close-up" loading="lazy"><span class="badge lbl">Polished</span></div>'+
        '<div class="sd-body"><div class="eyebrow">'+esc(s.family)+'</div><h2 id="sdName">'+esc(s.name)+'</h2><div class="fam">'+esc(s.fam)+'</div><p class="line">'+esc(s.line)+'</p>'+
        '<div class="kv"><span>Finishes</span>'+chips(s.fin)+'</div>'+
        '<div class="kv"><span>Formats</span>'+chips(s.prod)+'</div>'+
